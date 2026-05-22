@@ -1,0 +1,331 @@
+{
+  "timestamp": "2026-05-21T01:29:53",
+  "results": {
+    "FREEZER_001": {
+      "zone_id": "FREEZER_001",
+      "zone_name": "冷冻区",
+      "truck_id": "TRUCK-001",
+      "prediction_available": true,
+      "prediction_horizon_minutes": 15,
+      "lookback_window_minutes": 60,
+      "current_temp": -14.374285714285712,
+      "predicted_temps": [
+        -22.41177725608657,
+        -22.317840086612645,
+        -22.4977743078437,
+        -22.39835637559389,
+        -22.261956715655653,
+        -22.401941164228205,
+        -22.139999793920232,
+        -22.17511101673463,
+        -22.195186454832633,
+        -22.454374392368685,
+        -22.439990101326075,
+        -22.522361389170445,
+        -22.754676560554483,
+        -23.119481306773658,
+        -22.487089837956074
+      ],
+      "drift_analysis": {
+        "will_drift": false,
+        "severity": "MEDIUM",
+        "trend_per_sample": -0.017615012106537504,
+        "predicted_max": -22.139999793920232,
+        "predicted_min": -23.119481306773658,
+        "predicted_mean": -22.43852778397717,
+        "upper_violation_probability": 0.0,
+        "lower_violation_probability": 0.0,
+        "will_exceed_upper": false,
+        "will_exceed_lower": false,
+        "will_warn_upper": false,
+        "will_warn_lower": true,
+        "heat_leakage_detected": false,
+        "exceed_time_index": null
+      },
+      "adjacent_analysis": {
+        "has_adjacent_data": true,
+        "adjacent_zones": [
+          {
+            "zone_id": "REFRIGERATOR_001",
+            "zone_name": "冷藏区",
+            "current_temp": 4.797142857142857,
+            "temp_diff": -19.17142857142857,
+            "heat_leakage_detected": false
+          }
+        ],
+        "heat_leakage_detected": false,
+        "problematic_adjacent_zones": []
+      },
+      "threshold": {
+        "lower": -25.0,
+        "upper": -18.0,
+        "warning_lower": -22.0,
+        "warning_upper": -19.0
+      },
+      "timestamp": "2026-05-21T01:29:53"
+    },
+    "REFRIGERATOR_001": {
+      "zone_id": "REFRIGERATOR_001",
+      "zone_name": "冷藏区",
+      "truck_id": "TRUCK-001",
+      "prediction_available": true,
+      "prediction_horizon_minutes": 15,
+      "lookback_window_minutes": 60,
+      "current_temp": 4.797142857142857,
+      "predicted_temps": [
+        6.413975988489922,
+        6.357459461831938,
+        6.638072574247635,
+        6.688798626738935,
+        6.990970331165828,
+        6.816470305453008,
+        6.889316572496562,
+        7.137818042695338,
+        7.34672540755676,
+        6.923539314041269,
+        7.069346512248596,
+        7.030811346266954,
+        7.599038120119555,
+        7.425133427112649,
+        7.546548973225531
+      ],
+      "drift_analysis": {
+        "will_drift": false,
+        "severity": "MEDIUM",
+        "trend_per_sample": 0.017542372881355933,
+        "predicted_max": 7.599038120119555,
+        "predicted_min": 6.357459461831938,
+        "predicted_mean": 6.9916016669126995,
+        "upper_violation_probability": 0.0,
+        "lower_violation_probability": 0.0,
+        "will_exceed_upper": false,
+        "will_exceed_lower": false,
+        "will_warn_upper": true,
+        "will_warn_lower": false,
+        "heat_leakage_detected": true,
+        "exceed_time_index": null
+      },
+      "adjacent_analysis": {
+        "has_adjacent_data": true,
+        "adjacent_zones": [
+          {
+            "zone_id": "FREEZER_001",
+            "zone_name": "冷冻区",
+            "current_temp": -14.374285714285712,
+            "temp_diff": 19.17142857142857,
+            "heat_leakage_detected": false
+          },
+          {
+            "zone_id": "NORMAL_001",
+            "zone_name": "常温区",
+            "current_temp": 14.12142857142857,
+            "temp_diff": -9.324285714285713,
+            "heat_leakage_detected": true
+          }
+        ],
+        "heat_leakage_detected": true,
+        "problematic_adjacent_zones": [
+          "NORMAL_001"
+        ]
+      },
+      "threshold": {
+        "lower": 2.0,
+        "upper": 8.0,
+        "warning_lower": 3.0,
+        "warning_upper": 7.0
+      },
+      "timestamp": "2026-05-21T01:29:53"
+    },
+    "NORMAL_001": {
+      "zone_id": "NORMAL_001",
+      "zone_name": "常温区",
+      "truck_id": "TRUCK-001",
+      "prediction_available": true,
+      "prediction_horizon_minutes": 15,
+      "lookback_window_minutes": 60,
+      "current_temp": 14.12142857142857,
+      "predicted_temps": [
+        21.401024763143486,
+        21.283283487690433,
+        21.888550619981025,
+        21.750074164957923,
+        21.44319917067218,
+        21.736284716573458,
+        21.954700833800537,
+        22.34315186319984,
+        22.391771603306466,
+        22.31052883532959,
+        22.127068058482653,
+        22.010150962468387,
+        22.13071877933573,
+        22.651596772286673,
+        23.06101071731894
+      ],
+      "drift_analysis": {
+        "will_drift": false,
+        "severity": "LOW",
+        "trend_per_sample": 0.02303571428571427,
+        "predicted_max": 23.06101071731894,
+        "predicted_min": 21.283283487690433,
+        "predicted_mean": 22.032207689903153,
+        "upper_violation_probability": 0.0,
+        "lower_violation_probability": 0.0,
+        "will_exceed_upper": false,
+        "will_exceed_lower": false,
+        "will_warn_upper": false,
+        "will_warn_lower": false,
+        "heat_leakage_detected": false,
+        "exceed_time_index": null
+      },
+      "adjacent_analysis": {
+        "has_adjacent_data": true,
+        "adjacent_zones": [
+          {
+            "zone_id": "REFRIGERATOR_001",
+            "zone_name": "冷藏区",
+            "current_temp": 4.797142857142857,
+            "temp_diff": 9.324285714285713,
+            "heat_leakage_detected": false
+          }
+        ],
+        "heat_leakage_detected": false,
+        "problematic_adjacent_zones": []
+      },
+      "threshold": {
+        "lower": 10.0,
+        "upper": 30.0,
+        "warning_lower": 15.0,
+        "warning_upper": 25.0
+      },
+      "timestamp": "2026-05-21T01:29:53"
+    },
+    "FREEZER_002": {
+      "zone_id": "FREEZER_002",
+      "zone_name": "冷冻区",
+      "truck_id": "TRUCK-002",
+      "prediction_available": true,
+      "prediction_horizon_minutes": 15,
+      "lookback_window_minutes": 60,
+      "current_temp": -10.178571428571427,
+      "predicted_temps": [
+        -15.723963243423485,
+        -15.820470398840527,
+        -15.339235138534079,
+        -14.887094725893428,
+        -14.899426901609598,
+        -14.90777835813443,
+        -14.14179179306997,
+        -14.201087807921446,
+        -14.0771361127853,
+        -13.738634106407602,
+        -12.760153599528149,
+        -13.424618417835646,
+        -12.824907177955286,
+        -12.804270766101942,
+        -12.61682422940369
+      ],
+      "drift_analysis": {
+        "will_drift": true,
+        "severity": "HIGH",
+        "trend_per_sample": 0.017976190476190486,
+        "predicted_max": -12.61682422940369,
+        "predicted_min": -15.820470398840527,
+        "predicted_mean": -14.144492851829636,
+        "upper_violation_probability": 1.0,
+        "lower_violation_probability": 0.0,
+        "will_exceed_upper": true,
+        "will_exceed_lower": false,
+        "will_warn_upper": true,
+        "will_warn_lower": false,
+        "heat_leakage_detected": true,
+        "exceed_time_index": 1
+      },
+      "adjacent_analysis": {
+        "has_adjacent_data": true,
+        "adjacent_zones": [
+          {
+            "zone_id": "REFRIGERATOR_002",
+            "zone_name": "冷藏区",
+            "current_temp": 3.8742857142857146,
+            "temp_diff": -14.052857142857142,
+            "heat_leakage_detected": true
+          }
+        ],
+        "heat_leakage_detected": true,
+        "problematic_adjacent_zones": [
+          "REFRIGERATOR_002"
+        ]
+      },
+      "threshold": {
+        "lower": -25.0,
+        "upper": -18.0,
+        "warning_lower": -22.0,
+        "warning_upper": -19.0
+      },
+      "timestamp": "2026-05-21T01:29:53"
+    },
+    "REFRIGERATOR_002": {
+      "zone_id": "REFRIGERATOR_002",
+      "zone_name": "冷藏区",
+      "truck_id": "TRUCK-002",
+      "prediction_available": true,
+      "prediction_horizon_minutes": 15,
+      "lookback_window_minutes": 60,
+      "current_temp": 3.8742857142857146,
+      "predicted_temps": [
+        3.216288744780282,
+        2.9780939620950324,
+        3.035476559280478,
+        3.133502571078422,
+        2.8976501055726875,
+        3.0014183243897854,
+        2.960541627062886,
+        2.7979293441869357,
+        2.8459114028618195,
+        2.808199993568257,
+        2.747299902730196,
+        2.7459079140843823,
+        2.575066666141163,
+        2.7350384137586796,
+        2.6132062011178756
+      ],
+      "drift_analysis": {
+        "will_drift": false,
+        "severity": "MEDIUM",
+        "trend_per_sample": 0.00829761904761905,
+        "predicted_max": 3.216288744780282,
+        "predicted_min": 2.575066666141163,
+        "predicted_mean": 2.8727687821805925,
+        "upper_violation_probability": 0.0,
+        "lower_violation_probability": 0.0,
+        "will_exceed_upper": false,
+        "will_exceed_lower": false,
+        "will_warn_upper": false,
+        "will_warn_lower": true,
+        "heat_leakage_detected": false,
+        "exceed_time_index": null
+      },
+      "adjacent_analysis": {
+        "has_adjacent_data": true,
+        "adjacent_zones": [
+          {
+            "zone_id": "FREEZER_002",
+            "zone_name": "冷冻区",
+            "current_temp": -10.178571428571427,
+            "temp_diff": 14.052857142857142,
+            "heat_leakage_detected": false
+          }
+        ],
+        "heat_leakage_detected": false,
+        "problematic_adjacent_zones": []
+      },
+      "threshold": {
+        "lower": 2.0,
+        "upper": 8.0,
+        "warning_lower": 3.0,
+        "warning_upper": 7.0
+      },
+      "timestamp": "2026-05-21T01:29:53"
+    }
+  }
+}

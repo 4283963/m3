@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: alert-center
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    default-property-inclusion: non_null
+
+alert:
+  webhook:
+    driver-url-template: "https://driver-app.coldchain.example.com/api/alert?truck_id={truck_id}"
+    dispatcher-url: "https://dispatcher.coldchain.example.com/api/alert"
+    timeout: 5000
+    retry-count: 2
+  zones-config-path: "config/zones.json"
+  log:
+    dir: "logs"
+    level: "INFO"
+
+logging:
+  level:
+    root: INFO
+    com.coldchain.alert: DEBUG

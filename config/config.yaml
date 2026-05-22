@@ -1,0 +1,43 @@
+app:
+  name: cold-chain-temperature-predictor
+  version: 1.0.0
+
+data_collector:
+  iot_platform:
+    base_url: "https://iot-api.coldchain.example.com/v1"
+    api_key: "${IOT_API_KEY}"
+    timeout: 10
+    retry_count: 3
+    retry_delay: 2
+  pull_interval_seconds: 60
+  batch_size: 100
+  zones_config_path: "config/zones.json"
+  output_topic: "temperature_cleaned"
+  output_dir: "data/cleaned"
+
+predictor:
+  model_path: "predictor/model/lstm_model.h5"
+  scaler_path: "predictor/model/scaler.pkl"
+  lookback_window_minutes: 60
+  prediction_horizon_minutes: 15
+  sampling_interval_seconds: 60
+  drift_threshold_high: 0.85
+  drift_threshold_medium: 0.70
+  alert_topic: "temperature_alert"
+  clean_data_topic: "temperature_cleaned"
+
+alert_center:
+  server_port: 8080
+  webhook:
+    driver_url_template: "https://driver-app.coldchain.example.com/api/alert?truck_id={truck_id}"
+    dispatcher_url: "https://dispatcher.coldchain.example.com/api/alert"
+    timeout: 5
+    retry_count: 2
+  zones_config_path: "config/zones.json"
+  log:
+    dir: "logs"
+    level: "INFO"
+
+logging:
+  level: INFO
+  format: "%(asctime)s [%(levelname)s] %(name)s: %(message)s"

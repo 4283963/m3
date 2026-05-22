@@ -1,0 +1,58 @@
+{
+  "timestamp": "2026-05-21T01:29:53",
+  "alerts": [
+    {
+      "alert_id": "ALT-20260521092953-FREEZER_002",
+      "zone_id": "FREEZER_002",
+      "zone_name": "冷冻区",
+      "truck_id": "TRUCK-002",
+      "severity": "HIGH",
+      "alert_type": "TEMPERATURE_DRIFT_PREDICTED",
+      "message": "[HIGH] 温度漂移预警 | 车辆: TRUCK-002 | 区域: 冷冻区 | 当前温度: -10.178571428571427°C | 预测区间: -15.820470398840527°C ~ -12.61682422940369°C | 预测窗口: 15分钟 | 疑似受相邻温区(冷藏区)漏热影响",
+      "current_temperature": -10.178571428571427,
+      "predicted_temperature_range": {
+        "min": -15.820470398840527,
+        "max": -12.61682422940369,
+        "mean": -14.144492851829636
+      },
+      "threshold": {
+        "lower": -25.0,
+        "upper": -18.0,
+        "warning_lower": -22.0,
+        "warning_upper": -19.0
+      },
+      "prediction_horizon_minutes": 15,
+      "expected_exceed_time_index": 1,
+      "heat_leakage_detected": true,
+      "adjacent_zone_analysis": {
+        "has_adjacent_data": true,
+        "adjacent_zones": [
+          {
+            "zone_id": "REFRIGERATOR_002",
+            "zone_name": "冷藏区",
+            "current_temp": 3.8742857142857146,
+            "temp_diff": -14.052857142857142,
+            "heat_leakage_detected": true
+          }
+        ],
+        "heat_leakage_detected": true,
+        "problematic_adjacent_zones": [
+          "REFRIGERATOR_002"
+        ]
+      },
+      "timestamp": "2026-05-21T01:29:53",
+      "recipients": {
+        "driver": {
+          "id": "DRV002",
+          "name": "王师傅",
+          "phone": "13800138002"
+        },
+        "dispatcher": {
+          "id": "DSP002",
+          "name": "赵调度",
+          "phone": "13900139002"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,4802 @@
+[
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:46:56Z",
+    "temperature": -21.36,
+    "humidity": 37.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:47:56Z",
+    "temperature": -21.09,
+    "humidity": 30.7,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:48:56Z",
+    "temperature": -16.44,
+    "humidity": 40.6,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:49:56Z",
+    "temperature": -21.68,
+    "humidity": 33.5,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:50:56Z",
+    "temperature": -21.52,
+    "humidity": 38.5,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:51:56Z",
+    "temperature": -16.46,
+    "humidity": 56.3,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:52:56Z",
+    "temperature": -21.71,
+    "humidity": 30.6,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:53:56Z",
+    "temperature": -21.55,
+    "humidity": 51.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:54:56Z",
+    "temperature": -21.58,
+    "humidity": 38.6,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:55:56Z",
+    "temperature": -21.71,
+    "humidity": 45.1,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:56:56Z",
+    "temperature": -21.5,
+    "humidity": 52.1,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:57:56Z",
+    "temperature": -21.39,
+    "humidity": 62.3,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:58:56Z",
+    "temperature": -21.45,
+    "humidity": 43.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:59:56Z",
+    "temperature": -21.57,
+    "humidity": 36.3,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:00:56Z",
+    "temperature": -21.44,
+    "humidity": 52.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:01:56Z",
+    "temperature": -21.59,
+    "humidity": 78.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:02:56Z",
+    "temperature": -16.17,
+    "humidity": 39.4,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:03:56Z",
+    "temperature": -21.3,
+    "humidity": 66.7,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:04:56Z",
+    "temperature": -21.58,
+    "humidity": 53.7,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:05:56Z",
+    "temperature": -21.38,
+    "humidity": 71.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:06:56Z",
+    "temperature": -16.48,
+    "humidity": 55.3,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:07:56Z",
+    "temperature": -21.69,
+    "humidity": 69.3,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:08:56Z",
+    "temperature": -21.6,
+    "humidity": 54.5,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:09:56Z",
+    "temperature": -21.47,
+    "humidity": 75.4,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:10:56Z",
+    "temperature": -21.28,
+    "humidity": 70.4,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:11:56Z",
+    "temperature": -21.34,
+    "humidity": 54.6,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:12:56Z",
+    "temperature": -21.51,
+    "humidity": 53.7,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:13:56Z",
+    "temperature": -21.52,
+    "humidity": 34.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:14:56Z",
+    "temperature": -21.35,
+    "humidity": 64.7,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:15:56Z",
+    "temperature": -21.5,
+    "humidity": 34.7,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:16:56Z",
+    "temperature": -21.22,
+    "humidity": 79.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:17:56Z",
+    "temperature": -21.71,
+    "humidity": 42.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:18:56Z",
+    "temperature": -21.49,
+    "humidity": 62.5,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:19:56Z",
+    "temperature": -21.44,
+    "humidity": 67.6,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:20:56Z",
+    "temperature": -21.66,
+    "humidity": 64.1,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:21:56Z",
+    "temperature": -21.7,
+    "humidity": 36.1,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:22:56Z",
+    "temperature": -21.13,
+    "humidity": 64.6,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:23:56Z",
+    "temperature": -21.52,
+    "humidity": 45.7,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:24:56Z",
+    "temperature": -21.33,
+    "humidity": 39.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:25:56Z",
+    "temperature": -21.44,
+    "humidity": 68.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:26:56Z",
+    "temperature": -21.36,
+    "humidity": 36.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:27:56Z",
+    "temperature": -21.24,
+    "humidity": 35.3,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:28:56Z",
+    "temperature": -21.48,
+    "humidity": 40.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:29:56Z",
+    "temperature": -21.75,
+    "humidity": 30.1,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:30:56Z",
+    "temperature": -21.71,
+    "humidity": 32.4,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:31:56Z",
+    "temperature": -21.53,
+    "humidity": 57.0,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:32:56Z",
+    "temperature": -21.44,
+    "humidity": 63.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:33:56Z",
+    "temperature": -20.97,
+    "humidity": 79.1,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:34:56Z",
+    "temperature": -21.59,
+    "humidity": 42.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:35:56Z",
+    "temperature": -21.61,
+    "humidity": 53.5,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:36:56Z",
+    "temperature": -21.73,
+    "humidity": 34.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:37:56Z",
+    "temperature": -21.66,
+    "humidity": 56.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:38:56Z",
+    "temperature": -21.47,
+    "humidity": 41.2,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:39:56Z",
+    "temperature": -21.26,
+    "humidity": 53.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:40:56Z",
+    "temperature": -21.73,
+    "humidity": 60.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:41:56Z",
+    "temperature": -21.54,
+    "humidity": 31.4,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:42:56Z",
+    "temperature": -21.52,
+    "humidity": 69.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:43:56Z",
+    "temperature": -21.88,
+    "humidity": 76.0,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:44:56Z",
+    "temperature": -21.47,
+    "humidity": 67.3,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:45:56Z",
+    "temperature": -21.41,
+    "humidity": 61.3,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:46:56Z",
+    "temperature": -21.41,
+    "humidity": 77.3,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:47:56Z",
+    "temperature": -21.87,
+    "humidity": 77.2,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:48:56Z",
+    "temperature": -21.38,
+    "humidity": 49.7,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:49:56Z",
+    "temperature": -21.42,
+    "humidity": 79.6,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:50:56Z",
+    "temperature": -21.52,
+    "humidity": 53.2,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:51:56Z",
+    "temperature": -21.34,
+    "humidity": 38.2,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:52:56Z",
+    "temperature": -21.69,
+    "humidity": 52.6,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:53:56Z",
+    "temperature": -21.07,
+    "humidity": 36.3,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:54:56Z",
+    "temperature": -21.43,
+    "humidity": 79.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:55:56Z",
+    "temperature": -21.41,
+    "humidity": 76.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:56:56Z",
+    "temperature": -21.35,
+    "humidity": 34.6,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:57:56Z",
+    "temperature": -21.43,
+    "humidity": 72.3,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:58:56Z",
+    "temperature": -21.36,
+    "humidity": 47.6,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:59:56Z",
+    "temperature": -21.57,
+    "humidity": 35.1,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:00:56Z",
+    "temperature": -21.55,
+    "humidity": 49.4,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:01:56Z",
+    "temperature": -21.46,
+    "humidity": 58.5,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:02:56Z",
+    "temperature": -21.39,
+    "humidity": 50.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:03:56Z",
+    "temperature": -22.07,
+    "humidity": 64.5,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:04:56Z",
+    "temperature": -21.39,
+    "humidity": 46.5,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:05:56Z",
+    "temperature": -21.35,
+    "humidity": 69.5,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:06:56Z",
+    "temperature": -21.68,
+    "humidity": 55.0,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:07:56Z",
+    "temperature": -21.66,
+    "humidity": 56.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:08:56Z",
+    "temperature": -21.37,
+    "humidity": 77.6,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:09:56Z",
+    "temperature": 48.44,
+    "humidity": 40.0,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:10:56Z",
+    "temperature": -21.78,
+    "humidity": 57.7,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:11:56Z",
+    "temperature": -21.49,
+    "humidity": 53.1,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:12:56Z",
+    "temperature": -21.31,
+    "humidity": 54.2,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:13:56Z",
+    "temperature": -21.72,
+    "humidity": 67.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:14:56Z",
+    "temperature": -21.71,
+    "humidity": 48.2,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:15:56Z",
+    "temperature": -21.05,
+    "humidity": 50.6,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:16:56Z",
+    "temperature": -21.67,
+    "humidity": 36.2,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:17:56Z",
+    "temperature": -21.43,
+    "humidity": 57.0,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:18:56Z",
+    "temperature": -22.01,
+    "humidity": 76.5,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:19:56Z",
+    "temperature": -20.74,
+    "humidity": 79.4,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:20:56Z",
+    "temperature": -21.53,
+    "humidity": 54.4,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:21:56Z",
+    "temperature": -20.73,
+    "humidity": 72.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:22:56Z",
+    "temperature": -22.37,
+    "humidity": 75.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:23:56Z",
+    "temperature": -22.31,
+    "humidity": 37.0,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:24:56Z",
+    "temperature": -22.97,
+    "humidity": 43.5,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:25:56Z",
+    "temperature": -20.07,
+    "humidity": 40.2,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:26:56Z",
+    "temperature": -20.14,
+    "humidity": 64.5,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:27:56Z",
+    "temperature": -23.29,
+    "humidity": 66.1,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:28:56Z",
+    "temperature": -19.4,
+    "humidity": 36.7,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:29:56Z",
+    "temperature": -23.52,
+    "humidity": 39.8,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:30:56Z",
+    "temperature": -23.38,
+    "humidity": 69.6,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:31:56Z",
+    "temperature": -19.15,
+    "humidity": 51.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:32:56Z",
+    "temperature": -14.08,
+    "humidity": 31.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:33:56Z",
+    "temperature": -23.88,
+    "humidity": 78.0,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:34:56Z",
+    "temperature": -18.97,
+    "humidity": 53.6,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:35:56Z",
+    "temperature": -24.35,
+    "humidity": 66.3,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:36:56Z",
+    "temperature": -18.59,
+    "humidity": 44.0,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:37:56Z",
+    "temperature": -18.24,
+    "humidity": 58.4,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:38:56Z",
+    "temperature": -24.66,
+    "humidity": 45.5,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:39:56Z",
+    "temperature": -24.84,
+    "humidity": 43.5,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:40:56Z",
+    "temperature": -24.91,
+    "humidity": 60.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:41:56Z",
+    "temperature": -25.17,
+    "humidity": 79.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:42:56Z",
+    "temperature": -25.42,
+    "humidity": 62.4,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:43:56Z",
+    "temperature": -25.41,
+    "humidity": 52.7,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:44:56Z",
+    "temperature": -25.6,
+    "humidity": 36.1,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "FREEZER_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:45:56Z",
+    "temperature": -17.43,
+    "humidity": 32.9,
+    "device_id": "DEV-FREEZER_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:46:56Z",
+    "temperature": 5.0,
+    "humidity": 43.6,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:47:56Z",
+    "temperature": 4.92,
+    "humidity": 36.3,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:48:56Z",
+    "temperature": 4.91,
+    "humidity": 55.5,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:49:56Z",
+    "temperature": 5.11,
+    "humidity": 38.0,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:50:56Z",
+    "temperature": 4.83,
+    "humidity": 50.4,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:51:56Z",
+    "temperature": 4.85,
+    "humidity": 30.1,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:52:56Z",
+    "temperature": 5.07,
+    "humidity": 53.0,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:53:56Z",
+    "temperature": 4.9,
+    "humidity": 66.1,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:54:56Z",
+    "temperature": 4.65,
+    "humidity": 67.3,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:55:56Z",
+    "temperature": 4.88,
+    "humidity": 45.3,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:56:56Z",
+    "temperature": 5.27,
+    "humidity": 79.0,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:57:56Z",
+    "temperature": 4.89,
+    "humidity": 55.9,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:58:56Z",
+    "temperature": 5.11,
+    "humidity": 65.5,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:59:56Z",
+    "temperature": 4.92,
+    "humidity": 54.8,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:00:56Z",
+    "temperature": 5.11,
+    "humidity": 30.3,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:01:56Z",
+    "temperature": 4.72,
+    "humidity": 45.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:02:56Z",
+    "temperature": 5.32,
+    "humidity": 39.4,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:03:56Z",
+    "temperature": 5.06,
+    "humidity": 37.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:04:56Z",
+    "temperature": 5.06,
+    "humidity": 69.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:05:56Z",
+    "temperature": 5.03,
+    "humidity": 52.1,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:06:56Z",
+    "temperature": 5.2,
+    "humidity": 68.4,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:07:56Z",
+    "temperature": 5.0,
+    "humidity": 34.6,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:08:56Z",
+    "temperature": 4.87,
+    "humidity": 34.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:09:56Z",
+    "temperature": 4.93,
+    "humidity": 38.8,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:10:56Z",
+    "temperature": 4.84,
+    "humidity": 50.2,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:11:56Z",
+    "temperature": 5.1,
+    "humidity": 56.2,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:12:56Z",
+    "temperature": 4.99,
+    "humidity": 39.5,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:13:56Z",
+    "temperature": 4.81,
+    "humidity": 30.8,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:14:56Z",
+    "temperature": 4.87,
+    "humidity": 56.8,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:15:56Z",
+    "temperature": 4.91,
+    "humidity": 55.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:16:56Z",
+    "temperature": 5.01,
+    "humidity": 45.3,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:17:56Z",
+    "temperature": 5.09,
+    "humidity": 76.2,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:18:56Z",
+    "temperature": 5.15,
+    "humidity": 50.9,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:19:56Z",
+    "temperature": 4.85,
+    "humidity": 58.4,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:20:56Z",
+    "temperature": 4.97,
+    "humidity": 32.9,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:21:56Z",
+    "temperature": 4.91,
+    "humidity": 58.3,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:22:56Z",
+    "temperature": 5.2,
+    "humidity": 70.1,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:23:56Z",
+    "temperature": 5.24,
+    "humidity": 66.0,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:24:56Z",
+    "temperature": 5.22,
+    "humidity": 65.6,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:25:56Z",
+    "temperature": 5.07,
+    "humidity": 30.8,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:26:56Z",
+    "temperature": 5.19,
+    "humidity": 70.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:27:56Z",
+    "temperature": 5.09,
+    "humidity": 44.6,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:28:56Z",
+    "temperature": 4.94,
+    "humidity": 57.9,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:29:56Z",
+    "temperature": 4.94,
+    "humidity": 61.2,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:30:56Z",
+    "temperature": 4.71,
+    "humidity": 44.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:31:56Z",
+    "temperature": 5.0,
+    "humidity": 49.1,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:32:56Z",
+    "temperature": 5.02,
+    "humidity": 41.6,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:33:56Z",
+    "temperature": 4.95,
+    "humidity": 46.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:34:56Z",
+    "temperature": 10.13,
+    "humidity": 72.3,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:35:56Z",
+    "temperature": 5.08,
+    "humidity": 69.3,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:36:56Z",
+    "temperature": 5.15,
+    "humidity": 33.5,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:37:56Z",
+    "temperature": 5.08,
+    "humidity": 39.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:38:56Z",
+    "temperature": 5.03,
+    "humidity": 61.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:39:56Z",
+    "temperature": 5.12,
+    "humidity": 74.4,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:40:56Z",
+    "temperature": 4.9,
+    "humidity": 42.4,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:41:56Z",
+    "temperature": 4.9,
+    "humidity": 36.4,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:42:56Z",
+    "temperature": 5.19,
+    "humidity": 68.0,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:43:56Z",
+    "temperature": 5.01,
+    "humidity": 37.9,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:44:56Z",
+    "temperature": 4.84,
+    "humidity": 69.0,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:45:56Z",
+    "temperature": 4.72,
+    "humidity": 71.8,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:46:56Z",
+    "temperature": 5.04,
+    "humidity": 61.0,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:47:56Z",
+    "temperature": 5.23,
+    "humidity": 50.3,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:48:56Z",
+    "temperature": 5.34,
+    "humidity": 30.6,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:49:56Z",
+    "temperature": 5.22,
+    "humidity": 67.2,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:50:56Z",
+    "temperature": 5.12,
+    "humidity": 63.9,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:51:56Z",
+    "temperature": 5.05,
+    "humidity": 51.5,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:52:56Z",
+    "temperature": 4.96,
+    "humidity": 63.5,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:53:56Z",
+    "temperature": 4.95,
+    "humidity": 56.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:54:56Z",
+    "temperature": 5.19,
+    "humidity": 32.6,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:55:56Z",
+    "temperature": 5.23,
+    "humidity": 47.2,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:56:56Z",
+    "temperature": 4.81,
+    "humidity": 68.9,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:57:56Z",
+    "temperature": 4.84,
+    "humidity": 39.3,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:58:56Z",
+    "temperature": 5.01,
+    "humidity": 53.6,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:59:56Z",
+    "temperature": 4.76,
+    "humidity": 47.1,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:00:56Z",
+    "temperature": 4.93,
+    "humidity": 62.6,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:01:56Z",
+    "temperature": 4.92,
+    "humidity": 59.4,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:02:56Z",
+    "temperature": 4.93,
+    "humidity": 33.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:03:56Z",
+    "temperature": 4.95,
+    "humidity": 45.3,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:04:56Z",
+    "temperature": 5.09,
+    "humidity": 41.5,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:05:56Z",
+    "temperature": 4.94,
+    "humidity": 41.9,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:06:56Z",
+    "temperature": 4.73,
+    "humidity": 33.4,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:07:56Z",
+    "temperature": 4.79,
+    "humidity": 68.4,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:08:56Z",
+    "temperature": 4.99,
+    "humidity": 71.5,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:09:56Z",
+    "temperature": 5.15,
+    "humidity": 34.1,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:10:56Z",
+    "temperature": 4.92,
+    "humidity": 74.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:11:56Z",
+    "temperature": 5.11,
+    "humidity": 31.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:12:56Z",
+    "temperature": 5.14,
+    "humidity": 66.1,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:13:56Z",
+    "temperature": 4.84,
+    "humidity": 41.6,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:14:56Z",
+    "temperature": 4.91,
+    "humidity": 50.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:15:56Z",
+    "temperature": 5.12,
+    "humidity": 34.5,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:16:56Z",
+    "temperature": 10.0,
+    "humidity": 79.8,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:17:56Z",
+    "temperature": 5.0,
+    "humidity": 73.1,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:18:56Z",
+    "temperature": 4.61,
+    "humidity": 64.0,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:19:56Z",
+    "temperature": 4.52,
+    "humidity": 46.5,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:20:56Z",
+    "temperature": 5.46,
+    "humidity": 58.0,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:21:56Z",
+    "temperature": 5.89,
+    "humidity": 77.9,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:22:56Z",
+    "temperature": 6.02,
+    "humidity": 66.6,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:23:56Z",
+    "temperature": 3.84,
+    "humidity": 65.4,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:24:56Z",
+    "temperature": 4.13,
+    "humidity": 68.9,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:25:56Z",
+    "temperature": 3.71,
+    "humidity": 33.5,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:26:56Z",
+    "temperature": 3.94,
+    "humidity": 37.5,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:27:56Z",
+    "temperature": 6.58,
+    "humidity": 74.9,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:28:56Z",
+    "temperature": 6.58,
+    "humidity": 31.5,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:29:56Z",
+    "temperature": 3.44,
+    "humidity": 79.0,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:30:56Z",
+    "temperature": 2.78,
+    "humidity": 30.9,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:31:56Z",
+    "temperature": 3.1,
+    "humidity": 42.7,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:32:56Z",
+    "temperature": 2.91,
+    "humidity": 60.1,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:33:56Z",
+    "temperature": 12.2,
+    "humidity": 31.9,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:34:56Z",
+    "temperature": 2.78,
+    "humidity": 48.4,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:35:56Z",
+    "temperature": 7.6,
+    "humidity": 51.4,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:36:56Z",
+    "temperature": 7.66,
+    "humidity": 67.3,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:37:56Z",
+    "temperature": 2.11,
+    "humidity": 59.1,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:38:56Z",
+    "temperature": -89.24,
+    "humidity": 31.5,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:39:56Z",
+    "temperature": 2.44,
+    "humidity": 51.3,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:40:56Z",
+    "temperature": 8.1,
+    "humidity": 47.3,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:41:56Z",
+    "temperature": 8.17,
+    "humidity": 54.8,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:42:56Z",
+    "temperature": 1.82,
+    "humidity": 31.4,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:43:56Z",
+    "temperature": 1.59,
+    "humidity": 33.0,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:44:56Z",
+    "temperature": 1.56,
+    "humidity": 69.9,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "REFRIGERATOR_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:45:56Z",
+    "temperature": 1.61,
+    "humidity": 38.5,
+    "device_id": "DEV-REFRIGERATOR_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:46:56Z",
+    "temperature": 19.96,
+    "humidity": 36.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:47:56Z",
+    "temperature": 20.3,
+    "humidity": 51.4,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:48:56Z",
+    "temperature": 20.62,
+    "humidity": 65.9,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:49:56Z",
+    "temperature": 19.78,
+    "humidity": 34.8,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:50:56Z",
+    "temperature": 19.76,
+    "humidity": 56.2,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:51:56Z",
+    "temperature": 19.33,
+    "humidity": 67.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:52:56Z",
+    "temperature": 19.65,
+    "humidity": 74.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:53:56Z",
+    "temperature": 19.37,
+    "humidity": 35.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:54:56Z",
+    "temperature": 19.46,
+    "humidity": 75.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:55:56Z",
+    "temperature": 20.3,
+    "humidity": 59.0,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:56:56Z",
+    "temperature": 19.79,
+    "humidity": 62.4,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:57:56Z",
+    "temperature": 19.39,
+    "humidity": 46.6,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:58:56Z",
+    "temperature": 20.55,
+    "humidity": 61.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T06:59:56Z",
+    "temperature": 20.75,
+    "humidity": 67.0,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:00:56Z",
+    "temperature": 19.87,
+    "humidity": 45.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:01:56Z",
+    "temperature": 15.07,
+    "humidity": 54.7,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:02:56Z",
+    "temperature": 19.59,
+    "humidity": 70.6,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:03:56Z",
+    "temperature": 20.52,
+    "humidity": 59.7,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:04:56Z",
+    "temperature": 20.91,
+    "humidity": 41.6,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:05:56Z",
+    "temperature": 19.13,
+    "humidity": 47.0,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:06:56Z",
+    "temperature": 20.9,
+    "humidity": 56.6,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:07:56Z",
+    "temperature": 20.42,
+    "humidity": 44.7,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:08:56Z",
+    "temperature": 20.13,
+    "humidity": 49.0,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:09:56Z",
+    "temperature": 20.07,
+    "humidity": 68.7,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:10:56Z",
+    "temperature": 15.42,
+    "humidity": 70.6,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:11:56Z",
+    "temperature": 20.72,
+    "humidity": 70.9,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:12:56Z",
+    "temperature": 20.21,
+    "humidity": 60.9,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:13:56Z",
+    "temperature": 20.5,
+    "humidity": 35.7,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:14:56Z",
+    "temperature": 19.62,
+    "humidity": 39.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:15:56Z",
+    "temperature": 19.94,
+    "humidity": 58.2,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:16:56Z",
+    "temperature": 20.05,
+    "humidity": 41.5,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:17:56Z",
+    "temperature": 18.93,
+    "humidity": 60.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:18:56Z",
+    "temperature": 20.09,
+    "humidity": 72.7,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:19:56Z",
+    "temperature": 20.7,
+    "humidity": 37.9,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:20:56Z",
+    "temperature": 19.75,
+    "humidity": 43.6,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:21:56Z",
+    "temperature": 1.96,
+    "humidity": 47.2,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:22:56Z",
+    "temperature": 19.82,
+    "humidity": 64.4,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:23:56Z",
+    "temperature": 19.39,
+    "humidity": 46.8,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:24:56Z",
+    "temperature": 20.46,
+    "humidity": 37.0,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:25:56Z",
+    "temperature": 20.15,
+    "humidity": 74.5,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:26:56Z",
+    "temperature": 20.49,
+    "humidity": 57.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:27:56Z",
+    "temperature": 19.67,
+    "humidity": 79.0,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:28:56Z",
+    "temperature": 19.31,
+    "humidity": 47.4,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:29:56Z",
+    "temperature": 21.37,
+    "humidity": 30.9,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:30:56Z",
+    "temperature": 19.02,
+    "humidity": 73.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:31:56Z",
+    "temperature": 19.87,
+    "humidity": 41.6,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:32:56Z",
+    "temperature": 18.92,
+    "humidity": 79.8,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:33:56Z",
+    "temperature": 19.74,
+    "humidity": 40.2,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:34:56Z",
+    "temperature": 19.8,
+    "humidity": 41.5,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:35:56Z",
+    "temperature": 20.29,
+    "humidity": 47.4,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:36:56Z",
+    "temperature": 19.76,
+    "humidity": 45.9,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:37:56Z",
+    "temperature": 19.89,
+    "humidity": 31.6,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:38:56Z",
+    "temperature": 19.21,
+    "humidity": 30.5,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:39:56Z",
+    "temperature": 19.67,
+    "humidity": 61.5,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:40:56Z",
+    "temperature": 19.9,
+    "humidity": 76.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:41:56Z",
+    "temperature": 19.85,
+    "humidity": 74.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:42:56Z",
+    "temperature": 20.44,
+    "humidity": 53.2,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:43:56Z",
+    "temperature": 19.84,
+    "humidity": 48.2,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:44:56Z",
+    "temperature": 19.75,
+    "humidity": 59.7,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:45:56Z",
+    "temperature": 20.01,
+    "humidity": 66.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:46:56Z",
+    "temperature": -79.82,
+    "humidity": 75.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:47:56Z",
+    "temperature": 20.5,
+    "humidity": 57.6,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:48:56Z",
+    "temperature": 20.13,
+    "humidity": 72.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:49:56Z",
+    "temperature": 20.0,
+    "humidity": 49.9,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:50:56Z",
+    "temperature": 20.54,
+    "humidity": 63.6,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:51:56Z",
+    "temperature": 19.75,
+    "humidity": 51.4,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:52:56Z",
+    "temperature": 19.82,
+    "humidity": 61.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:53:56Z",
+    "temperature": 19.87,
+    "humidity": 62.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:54:56Z",
+    "temperature": 19.94,
+    "humidity": 37.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:55:56Z",
+    "temperature": 20.13,
+    "humidity": 40.9,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:56:56Z",
+    "temperature": 20.37,
+    "humidity": 37.4,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:57:56Z",
+    "temperature": 19.83,
+    "humidity": 37.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:58:56Z",
+    "temperature": 19.88,
+    "humidity": 32.4,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T07:59:56Z",
+    "temperature": 20.08,
+    "humidity": 53.8,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:00:56Z",
+    "temperature": 19.98,
+    "humidity": 43.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:01:56Z",
+    "temperature": 19.16,
+    "humidity": 31.8,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:02:56Z",
+    "temperature": 19.68,
+    "humidity": 36.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:03:56Z",
+    "temperature": 19.78,
+    "humidity": 76.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:04:56Z",
+    "temperature": 20.24,
+    "humidity": 45.2,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:05:56Z",
+    "temperature": 20.04,
+    "humidity": 30.4,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:06:56Z",
+    "temperature": 19.95,
+    "humidity": 53.6,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:07:56Z",
+    "temperature": 20.91,
+    "humidity": 71.2,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:08:56Z",
+    "temperature": 20.51,
+    "humidity": 53.5,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:09:56Z",
+    "temperature": 19.08,
+    "humidity": 51.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:10:56Z",
+    "temperature": 20.18,
+    "humidity": 33.0,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:11:56Z",
+    "temperature": 19.63,
+    "humidity": 34.6,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:12:56Z",
+    "temperature": 21.25,
+    "humidity": 30.8,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:13:56Z",
+    "temperature": 18.85,
+    "humidity": 78.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:14:56Z",
+    "temperature": 22.21,
+    "humidity": 36.8,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:15:56Z",
+    "temperature": 18.44,
+    "humidity": 56.0,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:16:56Z",
+    "temperature": 22.6,
+    "humidity": 77.4,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:17:56Z",
+    "temperature": 22.92,
+    "humidity": 77.8,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:18:56Z",
+    "temperature": 22.01,
+    "humidity": 78.2,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:19:56Z",
+    "temperature": 23.67,
+    "humidity": 31.9,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:20:56Z",
+    "temperature": 23.76,
+    "humidity": 68.7,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:21:56Z",
+    "temperature": 24.15,
+    "humidity": 61.6,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:22:56Z",
+    "temperature": 24.84,
+    "humidity": 37.4,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:23:56Z",
+    "temperature": 25.28,
+    "humidity": 53.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:24:56Z",
+    "temperature": 13.91,
+    "humidity": 38.4,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:25:56Z",
+    "temperature": 13.52,
+    "humidity": 62.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:26:56Z",
+    "temperature": 25.98,
+    "humidity": 42.5,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:27:56Z",
+    "temperature": 13.85,
+    "humidity": 56.0,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:28:56Z",
+    "temperature": 31.96,
+    "humidity": 46.9,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:29:56Z",
+    "temperature": 26.79,
+    "humidity": 55.8,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:30:56Z",
+    "temperature": 12.31,
+    "humidity": 69.8,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:31:56Z",
+    "temperature": 26.89,
+    "humidity": 55.7,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:32:56Z",
+    "temperature": 27.59,
+    "humidity": 55.8,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:33:56Z",
+    "temperature": 12.7,
+    "humidity": 52.5,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:34:56Z",
+    "temperature": 11.91,
+    "humidity": 60.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:35:56Z",
+    "temperature": 28.43,
+    "humidity": 33.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:36:56Z",
+    "temperature": 11.08,
+    "humidity": 42.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:37:56Z",
+    "temperature": 29.4,
+    "humidity": 67.7,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:38:56Z",
+    "temperature": 10.88,
+    "humidity": 43.2,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:39:56Z",
+    "temperature": 30.59,
+    "humidity": 51.6,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:40:56Z",
+    "temperature": 29.94,
+    "humidity": 37.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:41:56Z",
+    "temperature": 30.66,
+    "humidity": 46.3,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:42:56Z",
+    "temperature": 9.48,
+    "humidity": 77.4,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:43:56Z",
+    "temperature": 31.37,
+    "humidity": 35.9,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:44:56Z",
+    "temperature": 30.91,
+    "humidity": 73.1,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "NORMAL_001",
+    "truck_id": "TRUCK-001",
+    "timestamp": "2026-05-21T08:45:56Z",
+    "temperature": 31.79,
+    "humidity": 76.7,
+    "device_id": "DEV-NORMAL_001"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:46:56Z",
+    "temperature": -21.46,
+    "humidity": 38.0,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:47:56Z",
+    "temperature": -21.47,
+    "humidity": 68.0,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:48:56Z",
+    "temperature": -21.22,
+    "humidity": 50.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:49:56Z",
+    "temperature": -21.4,
+    "humidity": 60.9,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:50:56Z",
+    "temperature": -21.38,
+    "humidity": 39.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:51:56Z",
+    "temperature": -21.72,
+    "humidity": 36.7,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:52:56Z",
+    "temperature": -21.57,
+    "humidity": 77.4,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:53:56Z",
+    "temperature": -21.6,
+    "humidity": 69.4,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:54:56Z",
+    "temperature": -21.3,
+    "humidity": 37.9,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:55:56Z",
+    "temperature": -21.45,
+    "humidity": 73.7,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:56:56Z",
+    "temperature": -21.72,
+    "humidity": 68.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:57:56Z",
+    "temperature": -21.25,
+    "humidity": 34.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:58:56Z",
+    "temperature": -21.33,
+    "humidity": 60.4,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:59:56Z",
+    "temperature": -21.36,
+    "humidity": 39.8,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:00:56Z",
+    "temperature": -21.51,
+    "humidity": 71.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:01:56Z",
+    "temperature": -21.51,
+    "humidity": 69.5,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:02:56Z",
+    "temperature": -21.36,
+    "humidity": 77.4,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:03:56Z",
+    "temperature": -21.6,
+    "humidity": 56.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:04:56Z",
+    "temperature": -21.45,
+    "humidity": 66.1,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:05:56Z",
+    "temperature": -21.42,
+    "humidity": 30.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:06:56Z",
+    "temperature": -21.39,
+    "humidity": 75.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:07:56Z",
+    "temperature": -21.39,
+    "humidity": 43.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:08:56Z",
+    "temperature": -21.4,
+    "humidity": 38.1,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:09:56Z",
+    "temperature": -21.5,
+    "humidity": 49.3,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:10:56Z",
+    "temperature": -21.47,
+    "humidity": 72.5,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:11:56Z",
+    "temperature": -21.7,
+    "humidity": 79.8,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:12:56Z",
+    "temperature": -21.62,
+    "humidity": 37.0,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:13:56Z",
+    "temperature": -21.93,
+    "humidity": 63.7,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:14:56Z",
+    "temperature": -21.47,
+    "humidity": 43.8,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:15:56Z",
+    "temperature": -21.58,
+    "humidity": 57.8,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:16:56Z",
+    "temperature": -21.45,
+    "humidity": 35.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:17:56Z",
+    "temperature": -21.27,
+    "humidity": 72.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:18:56Z",
+    "temperature": -21.43,
+    "humidity": 40.7,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:19:56Z",
+    "temperature": -21.68,
+    "humidity": 51.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:20:56Z",
+    "temperature": -21.44,
+    "humidity": 75.5,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:21:56Z",
+    "temperature": -21.65,
+    "humidity": 47.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:22:56Z",
+    "temperature": -21.4,
+    "humidity": 69.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:23:56Z",
+    "temperature": -21.78,
+    "humidity": 57.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:24:56Z",
+    "temperature": -21.6,
+    "humidity": 59.7,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:25:56Z",
+    "temperature": -21.65,
+    "humidity": 44.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:26:56Z",
+    "temperature": -21.11,
+    "humidity": 56.0,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:27:56Z",
+    "temperature": -21.4,
+    "humidity": 32.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:28:56Z",
+    "temperature": -21.75,
+    "humidity": 38.8,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:29:56Z",
+    "temperature": -21.44,
+    "humidity": 41.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:30:56Z",
+    "temperature": -21.77,
+    "humidity": 45.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:31:56Z",
+    "temperature": -21.5,
+    "humidity": 79.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:32:56Z",
+    "temperature": -21.41,
+    "humidity": 36.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:33:56Z",
+    "temperature": -21.76,
+    "humidity": 31.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:34:56Z",
+    "temperature": -21.42,
+    "humidity": 60.7,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:35:56Z",
+    "temperature": -21.33,
+    "humidity": 73.8,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:36:56Z",
+    "temperature": -21.53,
+    "humidity": 35.9,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:37:56Z",
+    "temperature": -21.35,
+    "humidity": 61.0,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:38:56Z",
+    "temperature": -21.75,
+    "humidity": 55.8,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:39:56Z",
+    "temperature": -21.44,
+    "humidity": 52.5,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:40:56Z",
+    "temperature": -16.31,
+    "humidity": 74.9,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:41:56Z",
+    "temperature": -21.17,
+    "humidity": 62.5,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:42:56Z",
+    "temperature": -22.02,
+    "humidity": 72.7,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:43:56Z",
+    "temperature": -21.84,
+    "humidity": 72.0,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:44:56Z",
+    "temperature": -21.34,
+    "humidity": 46.8,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:45:56Z",
+    "temperature": -21.49,
+    "humidity": 71.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:46:56Z",
+    "temperature": -21.73,
+    "humidity": 47.9,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:47:56Z",
+    "temperature": -21.34,
+    "humidity": 67.4,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:48:56Z",
+    "temperature": -21.48,
+    "humidity": 36.4,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:49:56Z",
+    "temperature": -21.46,
+    "humidity": 61.1,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:50:56Z",
+    "temperature": -21.63,
+    "humidity": 70.7,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:51:56Z",
+    "temperature": -21.64,
+    "humidity": 76.4,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:52:56Z",
+    "temperature": -21.41,
+    "humidity": 60.4,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:53:56Z",
+    "temperature": -21.21,
+    "humidity": 61.1,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:54:56Z",
+    "temperature": -21.63,
+    "humidity": 64.1,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:55:56Z",
+    "temperature": -21.48,
+    "humidity": 71.1,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:56:56Z",
+    "temperature": -21.38,
+    "humidity": 65.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:57:56Z",
+    "temperature": -21.65,
+    "humidity": 55.3,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:58:56Z",
+    "temperature": -21.54,
+    "humidity": 40.4,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:59:56Z",
+    "temperature": -21.32,
+    "humidity": 49.8,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:00:56Z",
+    "temperature": -21.43,
+    "humidity": 53.9,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:01:56Z",
+    "temperature": -21.64,
+    "humidity": 42.0,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:02:56Z",
+    "temperature": -21.52,
+    "humidity": 53.3,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:03:56Z",
+    "temperature": -21.44,
+    "humidity": 77.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:04:56Z",
+    "temperature": -21.31,
+    "humidity": 75.4,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:05:56Z",
+    "temperature": -21.62,
+    "humidity": 66.3,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:06:56Z",
+    "temperature": -21.34,
+    "humidity": 63.5,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:07:56Z",
+    "temperature": -21.71,
+    "humidity": 37.8,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:08:56Z",
+    "temperature": -21.37,
+    "humidity": 49.8,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:09:56Z",
+    "temperature": -21.45,
+    "humidity": 45.7,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:10:56Z",
+    "temperature": -21.56,
+    "humidity": 76.7,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:11:56Z",
+    "temperature": -21.32,
+    "humidity": 66.3,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:12:56Z",
+    "temperature": -21.49,
+    "humidity": 66.3,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:13:56Z",
+    "temperature": -21.57,
+    "humidity": 70.7,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:14:56Z",
+    "temperature": -21.44,
+    "humidity": 52.8,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:15:56Z",
+    "temperature": -21.69,
+    "humidity": 74.1,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:16:56Z",
+    "temperature": -21.48,
+    "humidity": 46.1,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:17:56Z",
+    "temperature": -21.75,
+    "humidity": 78.3,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:18:56Z",
+    "temperature": -21.44,
+    "humidity": 50.0,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:19:56Z",
+    "temperature": -21.42,
+    "humidity": 79.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:20:56Z",
+    "temperature": -21.21,
+    "humidity": 71.1,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:21:56Z",
+    "temperature": -21.39,
+    "humidity": 51.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:22:56Z",
+    "temperature": -21.49,
+    "humidity": 48.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:23:56Z",
+    "temperature": -20.98,
+    "humidity": 72.7,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:24:56Z",
+    "temperature": -21.49,
+    "humidity": 35.9,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:25:56Z",
+    "temperature": -21.46,
+    "humidity": 55.8,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:26:56Z",
+    "temperature": -21.33,
+    "humidity": 55.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:27:56Z",
+    "temperature": -21.58,
+    "humidity": 61.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:28:56Z",
+    "temperature": -21.25,
+    "humidity": 56.4,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:29:56Z",
+    "temperature": -21.94,
+    "humidity": 64.3,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:30:56Z",
+    "temperature": -21.11,
+    "humidity": 54.4,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:31:56Z",
+    "temperature": -20.62,
+    "humidity": 53.0,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:32:56Z",
+    "temperature": -20.66,
+    "humidity": 73.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:33:56Z",
+    "temperature": -20.25,
+    "humidity": 56.7,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:34:56Z",
+    "temperature": -19.82,
+    "humidity": 45.7,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:35:56Z",
+    "temperature": -23.44,
+    "humidity": 37.4,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:36:56Z",
+    "temperature": -23.27,
+    "humidity": 50.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:37:56Z",
+    "temperature": -23.62,
+    "humidity": 38.8,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:38:56Z",
+    "temperature": -23.96,
+    "humidity": 40.0,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:39:56Z",
+    "temperature": -18.96,
+    "humidity": 48.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:40:56Z",
+    "temperature": -18.47,
+    "humidity": 76.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:41:56Z",
+    "temperature": -18.4,
+    "humidity": 38.2,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:42:56Z",
+    "temperature": -18.07,
+    "humidity": 41.1,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:43:56Z",
+    "temperature": -25.06,
+    "humidity": 77.5,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:44:56Z",
+    "temperature": -17.36,
+    "humidity": 61.6,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "FREEZER_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:45:56Z",
+    "temperature": -17.8,
+    "humidity": 41.0,
+    "device_id": "DEV-FREEZER_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:46:56Z",
+    "temperature": 5.14,
+    "humidity": 53.8,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:47:56Z",
+    "temperature": 5.1,
+    "humidity": 47.8,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:48:56Z",
+    "temperature": 4.95,
+    "humidity": 46.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:49:56Z",
+    "temperature": 4.85,
+    "humidity": 48.5,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:50:56Z",
+    "temperature": 4.99,
+    "humidity": 39.2,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:51:56Z",
+    "temperature": 5.1,
+    "humidity": 74.5,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:52:56Z",
+    "temperature": 5.21,
+    "humidity": 45.0,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:53:56Z",
+    "temperature": 9.98,
+    "humidity": 49.3,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:54:56Z",
+    "temperature": 4.92,
+    "humidity": 60.5,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:55:56Z",
+    "temperature": 5.03,
+    "humidity": 52.2,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:56:56Z",
+    "temperature": 5.04,
+    "humidity": 68.1,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:57:56Z",
+    "temperature": 4.92,
+    "humidity": 64.7,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:58:56Z",
+    "temperature": 5.05,
+    "humidity": 56.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T06:59:56Z",
+    "temperature": 5.01,
+    "humidity": 47.8,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:00:56Z",
+    "temperature": 5.04,
+    "humidity": 76.1,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:01:56Z",
+    "temperature": 5.19,
+    "humidity": 50.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:02:56Z",
+    "temperature": 4.91,
+    "humidity": 34.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:03:56Z",
+    "temperature": 5.05,
+    "humidity": 40.7,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:04:56Z",
+    "temperature": 5.02,
+    "humidity": 40.2,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:05:56Z",
+    "temperature": 4.98,
+    "humidity": 37.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:06:56Z",
+    "temperature": 4.97,
+    "humidity": 79.5,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:07:56Z",
+    "temperature": 4.85,
+    "humidity": 31.5,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:08:56Z",
+    "temperature": 4.67,
+    "humidity": 56.0,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:09:56Z",
+    "temperature": 5.03,
+    "humidity": 57.1,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:10:56Z",
+    "temperature": 4.8,
+    "humidity": 45.5,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:11:56Z",
+    "temperature": 4.9,
+    "humidity": 32.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:12:56Z",
+    "temperature": 5.03,
+    "humidity": 40.7,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:13:56Z",
+    "temperature": 4.89,
+    "humidity": 36.4,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:14:56Z",
+    "temperature": 5.1,
+    "humidity": 67.0,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:15:56Z",
+    "temperature": 4.9,
+    "humidity": 60.1,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:16:56Z",
+    "temperature": 4.99,
+    "humidity": 45.5,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:17:56Z",
+    "temperature": 4.91,
+    "humidity": 37.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:18:56Z",
+    "temperature": 4.94,
+    "humidity": 43.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:19:56Z",
+    "temperature": 4.88,
+    "humidity": 69.7,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:20:56Z",
+    "temperature": 5.07,
+    "humidity": 76.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:21:56Z",
+    "temperature": 5.15,
+    "humidity": 65.8,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:22:56Z",
+    "temperature": 5.13,
+    "humidity": 33.2,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:23:56Z",
+    "temperature": 5.08,
+    "humidity": 37.1,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:24:56Z",
+    "temperature": 4.78,
+    "humidity": 70.3,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:25:56Z",
+    "temperature": 4.94,
+    "humidity": 63.8,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:26:56Z",
+    "temperature": 5.19,
+    "humidity": 42.3,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:27:56Z",
+    "temperature": 4.91,
+    "humidity": 55.5,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:28:56Z",
+    "temperature": 5.21,
+    "humidity": 59.3,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:29:56Z",
+    "temperature": 4.96,
+    "humidity": 35.5,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:30:56Z",
+    "temperature": 5.03,
+    "humidity": 59.3,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:31:56Z",
+    "temperature": 4.97,
+    "humidity": 42.4,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:32:56Z",
+    "temperature": 4.94,
+    "humidity": 51.0,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:33:56Z",
+    "temperature": 4.95,
+    "humidity": 53.5,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:34:56Z",
+    "temperature": 4.87,
+    "humidity": 34.7,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:35:56Z",
+    "temperature": 4.92,
+    "humidity": 60.4,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:36:56Z",
+    "temperature": 5.15,
+    "humidity": 74.4,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:37:56Z",
+    "temperature": 5.0,
+    "humidity": 47.1,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:38:56Z",
+    "temperature": 4.85,
+    "humidity": 50.1,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:39:56Z",
+    "temperature": 5.17,
+    "humidity": 76.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:40:56Z",
+    "temperature": 4.82,
+    "humidity": 52.3,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:41:56Z",
+    "temperature": 4.84,
+    "humidity": 66.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:42:56Z",
+    "temperature": 4.95,
+    "humidity": 70.5,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:43:56Z",
+    "temperature": 5.04,
+    "humidity": 77.8,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:44:56Z",
+    "temperature": 4.85,
+    "humidity": 63.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:45:56Z",
+    "temperature": 5.1,
+    "humidity": 47.2,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:46:56Z",
+    "temperature": 4.9,
+    "humidity": 54.4,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:47:56Z",
+    "temperature": 4.77,
+    "humidity": 50.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:48:56Z",
+    "temperature": 4.95,
+    "humidity": 31.2,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:49:56Z",
+    "temperature": 4.96,
+    "humidity": 65.4,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:50:56Z",
+    "temperature": 5.12,
+    "humidity": 46.5,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:51:56Z",
+    "temperature": 5.11,
+    "humidity": 63.3,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:52:56Z",
+    "temperature": 4.99,
+    "humidity": 72.4,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:53:56Z",
+    "temperature": 4.91,
+    "humidity": 58.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:54:56Z",
+    "temperature": 5.01,
+    "humidity": 31.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:55:56Z",
+    "temperature": 4.87,
+    "humidity": 50.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:56:56Z",
+    "temperature": 4.97,
+    "humidity": 75.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:57:56Z",
+    "temperature": 4.82,
+    "humidity": 68.0,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:58:56Z",
+    "temperature": 5.08,
+    "humidity": 68.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T07:59:56Z",
+    "temperature": 5.02,
+    "humidity": 38.2,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:00:56Z",
+    "temperature": 5.01,
+    "humidity": 54.8,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:01:56Z",
+    "temperature": 5.03,
+    "humidity": 43.7,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:02:56Z",
+    "temperature": 5.05,
+    "humidity": 31.2,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:03:56Z",
+    "temperature": 5.22,
+    "humidity": 67.2,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:04:56Z",
+    "temperature": 5.26,
+    "humidity": 50.7,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:05:56Z",
+    "temperature": 5.01,
+    "humidity": 59.0,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:06:56Z",
+    "temperature": 4.79,
+    "humidity": 44.3,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:07:56Z",
+    "temperature": 4.9,
+    "humidity": 45.4,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:08:56Z",
+    "temperature": 4.96,
+    "humidity": 66.8,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:09:56Z",
+    "temperature": 5.22,
+    "humidity": 34.5,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:10:56Z",
+    "temperature": 5.06,
+    "humidity": 33.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:11:56Z",
+    "temperature": 0.14,
+    "humidity": 78.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:12:56Z",
+    "temperature": 5.19,
+    "humidity": 45.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:13:56Z",
+    "temperature": 4.88,
+    "humidity": 65.8,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:14:56Z",
+    "temperature": 5.07,
+    "humidity": 35.3,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:15:56Z",
+    "temperature": 4.94,
+    "humidity": 59.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:16:56Z",
+    "temperature": 5.01,
+    "humidity": 43.7,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:17:56Z",
+    "temperature": 5.21,
+    "humidity": 76.2,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:18:56Z",
+    "temperature": 5.27,
+    "humidity": 53.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:19:56Z",
+    "temperature": 5.0,
+    "humidity": 53.3,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:20:56Z",
+    "temperature": 5.0,
+    "humidity": 44.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:21:56Z",
+    "temperature": 5.2,
+    "humidity": 49.3,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:22:56Z",
+    "temperature": 5.17,
+    "humidity": 76.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:23:56Z",
+    "temperature": 4.67,
+    "humidity": 54.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:24:56Z",
+    "temperature": 4.97,
+    "humidity": 34.2,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:25:56Z",
+    "temperature": 4.94,
+    "humidity": 42.0,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:26:56Z",
+    "temperature": 5.19,
+    "humidity": 36.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:27:56Z",
+    "temperature": 4.81,
+    "humidity": 48.1,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:28:56Z",
+    "temperature": 4.44,
+    "humidity": 49.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:29:56Z",
+    "temperature": 5.57,
+    "humidity": 31.0,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:30:56Z",
+    "temperature": 4.19,
+    "humidity": 75.3,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:31:56Z",
+    "temperature": 6.17,
+    "humidity": 53.5,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:32:56Z",
+    "temperature": 3.58,
+    "humidity": 73.1,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:33:56Z",
+    "temperature": 6.54,
+    "humidity": 33.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:34:56Z",
+    "temperature": 3.49,
+    "humidity": 42.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:35:56Z",
+    "temperature": 3.37,
+    "humidity": 38.1,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:36:56Z",
+    "temperature": 6.78,
+    "humidity": 64.5,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:37:56Z",
+    "temperature": 3.09,
+    "humidity": 59.7,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:38:56Z",
+    "temperature": 7.24,
+    "humidity": 31.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:39:56Z",
+    "temperature": 7.2,
+    "humidity": 52.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:40:56Z",
+    "temperature": 2.47,
+    "humidity": 34.2,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:41:56Z",
+    "temperature": 7.84,
+    "humidity": 48.0,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:42:56Z",
+    "temperature": 8.1,
+    "humidity": 35.6,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:43:56Z",
+    "temperature": 1.98,
+    "humidity": 69.7,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:44:56Z",
+    "temperature": -43.08,
+    "humidity": 57.9,
+    "device_id": "DEV-REFRIGERATOR_002"
+  },
+  {
+    "zone_id": "REFRIGERATOR_002",
+    "truck_id": "TRUCK-002",
+    "timestamp": "2026-05-21T08:45:56Z",
+    "temperature": 1.4,
+    "humidity": 77.1,
+    "device_id": "DEV-REFRIGERATOR_002"
+  }
+]
